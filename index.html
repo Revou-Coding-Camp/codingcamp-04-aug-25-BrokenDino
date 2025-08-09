@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Document</title>
+
+    <!--CSS External Link-->
+    <link rel="stylesheet" href="css/style.css"></script>
+
+    <!--Tailwind CSS CDN-->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[radial-gradient(circle,_#1e3a8a_0%,_#000000_100%)] text-blue-300">
+<div class="bg-gray-700 rounded">
+    
+    <!--Main Header-->
+    <header class="mt-30 text-center">
+    <div class="bg-slate-900 ml-100 mr-100 rounded py-6">
+        <h1 class="text-3xl font-bold">Todo List</h1>
+    </div>
+    <div class="italic text-blue-200 opacity-50">
+        "Even the smallest things you do today can have an impact on your future"
+    </div>
+    </header>
+
+    <!-- Main Content-->
+    <main class="px-100">
+
+        <form>
+            <div class="flex justify-center mt-5">
+                <input type="text" id="todo-input" placeholder="Add a todo..." class="rounded border p-2 w-1/2 mr-1">
+                <input type="date" id="date-input" placeholder="Add a todo..." class="rounded border p-2 w-1/2 ml-1">
+                <button type="button" onclick="validateForm();" class="ml-2 bg-blue-300 text-black p-4 font-bold rounded "> +</button>
+            </div>
+        </form>
+
+            <!--Action Section-->
+            <section class="flex justify-between space-x-2 mt-5">
+                <p class="text-white-200 p-4 font-bold text-xs">FILTER</p>
+                <button id="sort-task-button" class="bg-gray-900 rounded text-blue-200 p-4 font-bold text-xs">Sort by Task</button>
+                <button id="sort-date-button" class="bg-gray-900 rounded text-blue-200 p-4 font-bold text-xs">Sort by Date</button>
+                <button id="delete-all-button" class="bg-blue-300 rounded text-black font-bold p-4 text-xs">DELETE ALL</button>
+            </section>
+
+        <section class="mt-5">
+            <!-- Header -->
+            <div class="p-4 rounded-t flex justify-between text-xs bg-slate-900">
+                <p class="text-blue-200 font-bold w-1/4">TASK</p>
+                <p class="text-blue-200 font-bold w-1/4">DUE DATE</p>
+                <p class="text-blue-200 font-bold w-1/4">STATUS</p>
+                <p class="text-blue-200 font-bold w-1/4">ACTION</p>
+            </div>
+
+            <!-- Body -->
+            <div id="todo-items" class="p-4 rounded-b bg-slate-900">
+                <p class="text-blue-200 text-center">No task found</p>
+            </div>
+        </section>
+    </main>
+</div>
+    <!--Footer Content-->
+    <footer>
+
+    </footer>
+    
+    <!--JavaScript External-->
+    <script src="js/script.js"></script>
+</body>
+</html>
